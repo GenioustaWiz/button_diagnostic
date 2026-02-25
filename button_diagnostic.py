@@ -1,5 +1,5 @@
 # ═══════════════════════════════════════════════════════════════
-# BUTTON DIAGNOSTIC SCRIPT
+# BUTTON DIAGNOSTIC SCRIPT microython targeting PI Pico2040
 # ═══════════════════════════════════════════════════════════════
 # Run this ALONE on your Pico to confirm what each button pin is doing.
 # Watch the serial output (Thonny Shell / PuTTY) and press each button.
